@@ -8,6 +8,6 @@ Spaces Thoughtfully Shaped — interior design studio in Vesu, Surat, led by Vis
 
 ## Website
 
-Single-file static website (`index.html`) — no build step. Open it in a browser, or serve the folder with any static host (GitHub Pages: Settings → Pages → deploy from `main` branch, root folder).
+Static website, no build step. `index.html` plus flat image files, `og-image.jpg`, `robots.txt`, `sitemap.xml`, `llms.txt` and `404.html`. Host on GitHub Pages: Settings → Pages → deploy from `main` branch, root folder.
 
-Features: mobile-first editorial design in Warm Ochre Gold (#B68828) on Soft Alabaster Cream (#F2EEE8), Style Finder quiz that sends results via WhatsApp, before/after transformation slider, FAQ with structured data (SEO/AEO/GEO base), and WhatsApp consultation booking throughout.
+Features: phone-first editorial design in Warm Ochre Gold (#B68828) on Soft Alabaster Cream (#F2EEE8), three real projects (Chittorgarh, Kiran Concord Jahangirpura, Pioneer Viona), before/after transformation sliders, Style Finder quiz sending results via WhatsApp, FAQ with structured data (SEO/AEO/GEO base), and WhatsApp consultation booking throughout.
