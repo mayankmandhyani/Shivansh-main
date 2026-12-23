@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://mayankmandhyani.github.io/shivansh-interior/sitemap.xml
